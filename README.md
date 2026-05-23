@@ -87,6 +87,14 @@
 
 ---
 
+### 🏆 Achievements & Leadership
+
+* **Captain, University Kabaddi Team & Sports Lead:** Managed multi-college event operations and secured multiple championships (including AIU), demonstrating high-pressure leadership, discipline, and cross-functional teamwork.
+* **Hostel Buddy Scholar:** Selected as 1 of 3 student mentors batch-wide, earning a 1-year fee waiver for exceptional interpersonal and mentoring skills.
+* **Academic Excellence:** Earned a Letter of Recommendation for outstanding analytical contributions during the GITAM University Research Internship.
+
+---
+
 ### 📈 Developer Analytics
 
 <p align="center">
